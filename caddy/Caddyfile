@@ -1,0 +1,9 @@
+{
+    admin 0.0.0.0:2019
+    auto_https off
+}
+
+:80 {
+    # Default handler - routes dynamically configured via Admin API
+    respond "CommandPlane Proxy - No route configured" 404
+}

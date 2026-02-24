@@ -1,0 +1,31 @@
+{
+  "name": "commandplane",
+  "version": "0.1.0",
+  "description": "CLI for CommandPlane - Self-hosted Docker PaaS",
+  "main": "dist/index.js",
+  "bin": {
+    "commandplane": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "inquirer": "^10.1.1",
+    "axios": "^1.7.2",
+    "conf": "^13.0.1",
+    "execa": "^9.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3",
+    "@types/node": "^20.14.11",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
